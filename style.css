@@ -133,5 +133,6 @@ nav a:hover{
   .hero {
     min-height: auto;
     padding: 80px 5%;
+    min-height: 100dvh;
   }
 }
